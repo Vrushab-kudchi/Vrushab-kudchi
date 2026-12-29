@@ -4,13 +4,10 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Experience-4%20years%203%20months-blue?style=for-the-badge" alt="Experience" />
-  <img src="https://img.shields.io/badge/Availability-Immediately%20available-brightgreen?style=for-the-badge" alt="Availability" />
-  <img src="https://img.shields.io/badge/Location-Belagavi%2C%20Karnataka%2C%20India-orange?style=for-the-badge" alt="Location" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vrushab-kudchi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://drive.google.com/file/d/1EkxBResUDYfwXA-U8GVd7fshjIh7Pn4X/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-View-6f42c1?style=for-the-badge" alt="Resume" /></a>
 </p>
 
 ---
@@ -19,10 +16,7 @@
 
 Backend-heavy full-stack engineer with **4 years 3 months** of experience building and shipping production systems — from scalable APIs and integrations to modern web frontends and production AI.
 
-- 📍 Based in **Belagavi, Karnataka, India**
-- 💼 Open to **Bengaluru / Pune / Mumbai** (on-site & hybrid) and **remote roles hiring in India**
-- ⚡ **Immediately available**
-- 🤝 Best reached on [LinkedIn](https://www.linkedin.com/in/vrushab-kudchi/)
+- 🤝 Connect on [LinkedIn](https://www.linkedin.com/in/vrushab-kudchi/)
 
 ### 🛠️ Core Stack
 
@@ -58,6 +52,5 @@ Backend-heavy full-stack engineer with **4 years 3 months** of experience buildi
 ---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vrushab-kudchi/">LinkedIn</a> ·
-  <a href="https://drive.google.com/file/d/1EkxBResUDYfwXA-U8GVd7fshjIh7Pn4X/view?usp=drive_link">Resume</a>
+  <a href="https://www.linkedin.com/in/vrushab-kudchi/">LinkedIn</a>
 </p>
